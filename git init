@@ -1,0 +1,32 @@
+cat <<EOF > README.md
+# 🌐 Heart Sensing | Strategy & AI Consultant
+
+Expert en **Innovation Digitale** et **Productivité par l'IA**, j'accompagne les entreprises dans la transformation de leurs données en leviers stratégiques. Mon approche combine une expertise technique solide et une vision business orientée résultats.
+
+---
+
+## 🛠️ Stack Technique & Expertise
+
+| Domaine | Outils & Technologies |
+| :--- | :--- |
+| **IA & Productivity** | Gemini, Copilot, Microsoft Designer |
+| **Data & Learning** | Google Analytics 4, DataCamp, Data Strategy |
+| **Development** | NodeJS, Android Studio, Acode, GitHub |
+| **Collaboration** | Teams, Outlook, OneDrive |
+
+---
+
+## 📈 Projets Phares & Veille
+Actuellement focus sur l'optimisation des flux de données (GA4) et l'intégration de solutions IA pour maximiser l'efficience opérationnelle. 
+
+> **Dernière mise à jour :** Architecture de suivi analytique déployée avec succès (Tag ID: G-Q9HPY1VCK5).
+
+---
+
+## 📬 Contact & Connexion
+- **Email Pro :** heartsensing@gmail.com
+- **Veille Stratégique :** Lecteur assidu du *Monde* et de *Google Actualités* pour anticiper les mutations du marché.
+
+---
+*“L'innovation n'est pas seulement technologique, elle est stratégique.” — Heart Sensing*
+EOF

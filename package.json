@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@babel/eslint-parser": "^7.28.6",
+    "eslint": "^9.39.2"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "node-fetch": "^3.3.2"
+  }
+}
